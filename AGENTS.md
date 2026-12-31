@@ -33,9 +33,8 @@ Documentation-first product definition and architecture research. Do not start a
 
 ## Documentation conventions
 
-- Use clear Markdown.
-- Use descriptive headings and relative links.
-- Label content as **Established**, **Proposed**, **Hypothesis**, or **Open question** when status matters.
+- Use clear Markdown and descriptive headings.
+- Label content as Established, Proposed, Hypothesis, or Open question when status matters.
 - Include accessibility, privacy, security, and human-agency implications in relevant designs.
 - Avoid premature implementation detail.
 - Never add secrets, tokens, personal data, or credentials.
